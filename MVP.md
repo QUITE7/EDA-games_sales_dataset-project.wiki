@@ -1,8 +1,10 @@
 Welcome to the EDA-games_sales_dataset-project wiki!
 
-# Game DataSet project
+# Game Sales DataSet project
 
 ## MVP  
+
+***
 
 
 The main goal of this project is to study the video games market any analyze it to help
@@ -39,3 +41,4 @@ Follows it in the second place <font color=orange>"Europe"</font> as it is the s
 
 
 
+ 
